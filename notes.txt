@@ -1,0 +1,71 @@
+#Notes on Java
+1. Introduction
+
+* **Java** is a high-level, object-oriented programming language.
+* Developed by **Sun Microsystems** (1995), now owned by **Oracle**.
+* **Key principle**: *“Write Once, Run Anywhere”* → Java code runs on the **JVM (Java Virtual Machine)**.
+
+## 2. Features of Java
+1. **Simple** – Syntax is easy compared to C++.
+2. **Object-Oriented** – Everything is modeled as classes & objects.
+3. **Platform Independent** – Bytecode runs on JVM, not directly on OS.
+4. **Robust** – Strong memory management & exception handling.
+5. **Secure** – No direct memory access like C/C++.
+6. **Multithreaded** – Supports concurrent programming.
+7. **Distributed** – Libraries for networking, RMI, etc.
+8. **High Performance** – With JIT (Just-In-Time) compiler.
+
+## 3. Java Architecture
+1. **Java Source Code** - `.java` file
+2. **Compiler (javac)** - Converts source code to **Bytecode (.class file)**
+3. **JVM** - Executes bytecode.
+
+## 4. Java Basics
+* **Data Types**: `int`, `float`, `double`, `char`, `boolean`, `String`.
+* **Variables**: Used to store data.
+* **Operators**: `+ - * / %`, relational (`> < ==`), logical (`&& || !`).
+* **Control Statements**:
+  * Conditional → `if`, `if-else`, `switch`
+  * Loops - `for`, `while`, `do-while`
+  * Jump - `break`, `continue`
+
+## 5. OOP Concepts in Java
+1. **Class** - Blueprint of an object.
+2. **Object** - Instance of a class.
+3. **Encapsulation** - Wrapping data & methods (using `private`, getters/setters).
+4. **Inheritance** - Reuse code (`extends` keyword).
+5. **Polymorphism** - Method overloading & overriding.
+6. **Abstraction** - Hiding implementation details (`abstract class`, `interface`).
+
+## 6. Java I/O (Input/Output)
+* **FileWriter** - Write data into a file.
+* **FileReader** - Read data from a file.
+* **BufferedReader** - Efficient reading of text line by line.
+* **Scanner** - For console input.
+
+## 7. Exception Handling
+* Helps manage runtime errors.
+* **Keywords**:
+  * `try` - Code that might throw an error
+  * `catch` - Handles the error
+  * `finally` - Executes always
+  * `throw` - Used to throw an exception
+  * `throws` - Declares exceptions in method signature
+
+## 8. Java Collections Framework (JCF)
+* Provides ready-made data structures:
+  * **List** (ArrayList, LinkedList)
+  * **Set** (HashSet, TreeSet)
+  * **Map** (HashMap, TreeMap)
+
+## 9. Multithreading
+* **Thread** = Smallest unit of execution.
+* Create thread by:
+  1. Extending `Thread` class
+  2. Implementing `Runnable` interface
+* `start()` method - starts thread execution.
+
+## 10. Commonly Used Java Tools
+* **JDK** (Java Development Kit) - Compiler + Libraries.
+* **JRE** (Java Runtime Environment) - JVM + Libraries.
+* **JVM** (Java Virtual Machine) - Runs bytecode.
